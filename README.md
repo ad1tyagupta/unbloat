@@ -9,6 +9,10 @@ unbloat does two things:
 
 Everything runs over a USB cable (or Wi-Fi) from your computer. No root, nothing installed on the phone.
 
+![What a scan prints: storage by folder and app, then apps rated safe or caution](docs/images/scan.png)
+
+*Real unbloat output, run against the pretend phone from the test suite. Its app list and app sizes were captured from an Android 14 emulator.*
+
 ## What it does not do
 
 - Uninstall apps, root the phone, or touch apps' private data and logins.
